@@ -4,6 +4,10 @@ API pequena em Spring Boot feita na trilha Elas Tech para treinar rotas GET e as
 
 **Stack:** Java 21 · Spring Boot 3.5 · Spring Web · JUnit 5 + MockMvc
 
+## Demonstração
+
+![Demonstração da API](docs/demonstracao.gif)
+
 ## Como rodar
 
 ```powershell
